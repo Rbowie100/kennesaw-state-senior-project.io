@@ -16,19 +16,19 @@
   <body>
     
   
-    <img src="groupimages/Ryan.png" alt="Photo of Ryan" width="128" height="128" >
+    <img src="groupimages/Ryan.png" alt="Photo of Ryan" width="64" height="64" >
     <p>Role:Team leader and Website</p>
 
   
-    <img src="groupimages/Ale.png" alt="Photo of Ale" width="128" height="128">
+    <img src="groupimages/Ale.png" alt="Photo of Ale" width="64" height="64">
     <p>Role:Documents</p>
   
   
-    <img src="groupimages/Evan.png" alt="Photo of Evan" width="128" height="128">
+    <img src="groupimages/Evan.png" alt="Photo of Evan" width="64" height="64">
     <p>Role:Developer</p>
   
   
-    <img src="groupimages/Jose.png" alt="Photo of Jose" width="128" height="128">
+    <img src="groupimages/Jose.png" alt="Photo of Jose" width="64" height="64">
     <p>Role:Developer</p>
   
   <h>
