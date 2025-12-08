@@ -17,7 +17,9 @@
     
   
     <img src="groupimages/Ryan.png" alt="Photo of Ryan" width="64" height="64" >
-    <p>Role:Team leader and Website</p> <img src="groupimages/Ale.png" alt="Photo of Ale" width="64" height="64">
+    <p>Role:Team leader and Website</p> 
+    
+    <img src="groupimages/Ale.png" alt="Photo of Ale" width="64" height="64">
     <p>Role:Documents</p>
   
   
