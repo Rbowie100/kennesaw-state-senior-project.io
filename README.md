@@ -1,4 +1,4 @@
-# kennesaw-state-senior-project.io
+# kennesaw-state-senior-project.io https://github.com/Kenesaw-State-Senior-project/kennesaw-state-senior-project.io
 <html>
   <head>
    <style>
