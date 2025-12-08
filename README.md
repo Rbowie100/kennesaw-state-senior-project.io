@@ -3,10 +3,10 @@
   <head>
    <style>
      img{
-       border:20px solid Gray; 
+       border:5px solid Gray; 
      }
      body {
-       border: 50px solid Aqua;
+       border: 20px solid Aqua;
     
      }
    </style>
