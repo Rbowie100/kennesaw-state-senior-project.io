@@ -1,24 +1,19 @@
-// Model for Track Data Storage and Access
 class Track {
   final String name;
-  final String previewURL;
+  final String artists;
   final String imgURL;
   final String uri;
 
-  Track({
-    required this.name,
-    required this.previewURL,
-    required this.imgURL,
-    required this.uri,
-  });
+  Track({required this.name, required this.artists, required this.imgURL, required this.uri});
 
   factory Track.fromJson(Map<String, dynamic> json) {
+    final artists = (json['artists'] as List).map((a) => a['name']).join(', ');
+    final img = json['album']?['images']?[0]?['url'] ?? '';
     return Track(
-      name: json['name'],
-      previewURL: json['preview_url'] ?? '',
-      imgURL: json['album']?['images']?[0]?['url'] ?? '',
+      name: json['name'] ?? '',
+      artists: artists,
+      imgURL: img,
       uri: json['uri'],
     );
   }
-
 }

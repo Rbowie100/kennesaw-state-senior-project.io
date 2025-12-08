@@ -1,11 +1,7 @@
-// lib/models/playlist_node.dart -fixed and encapsulated Node class
-class PlaylistNode<Track> {
-  Track? value;
-  PlaylistNode<Track>? next;
-  PlaylistNode<Track>? previous;
+class PlaylistNode<T> {
+  T? value;
+  PlaylistNode<T>? next;
+  PlaylistNode<T>? previous;
 
-  PlaylistNode(this.value) {
-    next = null;
-    previous = null;
-  }
+  PlaylistNode(this.value);
 }

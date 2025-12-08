@@ -1,4 +1,3 @@
-// updated search.dart - Integrated with MusicProvider for searchTrack
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'providers/music_provider.dart';

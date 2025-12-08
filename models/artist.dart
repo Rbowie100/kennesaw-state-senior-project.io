@@ -1,4 +1,3 @@
-// Model for Artist Data Storage and Access
 class Artist {
   final String id;
   final String name;
@@ -7,9 +6,12 @@ class Artist {
   Artist({required this.id, required this.name, required this.imgURL});
 
   factory Artist.fromJson(Map<String, dynamic> json) {
-    final imgURL = (json['images'] as List).isNotEmpty
-        ? json['images'][0]['url']
-        : '';
-    return Artist(id: json['id'], name: json['name'], imgURL: imgURL);
+    final images = json['images'] as List?;
+    final imgURL = images != null && images.isNotEmpty ? images[0]['url'] as String : '';
+    return Artist(
+      id: json['id'] as String,
+      name: json['name'] as String,
+      imgURL: imgURL,
+    );
   }
 }
