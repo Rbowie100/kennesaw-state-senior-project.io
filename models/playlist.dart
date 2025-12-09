@@ -48,7 +48,6 @@ class Playlist<T> {
     trackList.clear();
   }
 
-  // ← THESE 3 LINES FIX YOUR ERRORS
   bool get isEmpty => trackList.isEmpty;
   int get length => trackList.length;
   Track operator [](int index) => trackList[index];
@@ -60,4 +59,5 @@ class Playlist<T> {
       print('${i + 1}. ${track.name} - ${track.artists}');
     }
   }
+
 }
