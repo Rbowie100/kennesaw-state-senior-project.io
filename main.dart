@@ -45,7 +45,7 @@ class _MyHomePageState extends State<MyHomePage> {
         title: const Text('Spotify 2.0'),
         backgroundColor: Colors.green,
         foregroundColor: Colors.white,
-        // REMOVED LOGIN BUTTON — NOT NEEDED FOR FULL SONGS
+        
       ),
       body: Row(
         children: [
@@ -141,4 +141,5 @@ class FavoritesPage extends StatelessWidget {
       },
     );
   }
+
 }
